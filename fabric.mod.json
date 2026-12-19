@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "totemrefill",
+  "version": "${version}",
+  "name": "Totem Refill",
+  "description": "بعد ما ينكسر التوتم، يرجّع توتم من الإنفنتوري (حتى الهوت بار) لليد الثانية بعد 3 ثواني.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.totemrefill.TotemRefillClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
